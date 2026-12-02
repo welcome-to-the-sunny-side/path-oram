@@ -1,4 +1,0 @@
-- optimize
-- offer multiple encryption schemes
-- properly benchmark
-- template block for o_array
